@@ -1,6 +1,7 @@
 # LUMEO 7일 무료 체험판
 
 ChatGPT, Claude, Gemini를 한 화면에서 함께 쓰는 Windows용 프로그램입니다.
+기본 디자인 130가지가 들어 있는 디자인 스튜디오에서 분위기를 고르면 그 느낌으로 PPT, Word, PDF, 그림, 홈페이지를 만듭니다.
 
 [체험판 내려받기](https://github.com/sb34200-ux/lumeo-trial/releases/latest/download/LUMEO-Trial-6h-Setup.exe) · [달라진 점 보기](https://github.com/sb34200-ux/lumeo-trial/releases/latest)
 
